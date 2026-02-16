@@ -1,0 +1,107 @@
+#root {
+  width: 100%;
+}
+
+.echwan{
+  text-align: center;
+  font-size: 20px;
+}
+
+body {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+}
+
+.box {
+  background: rgb(0, 0, 0);
+  width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 100px;
+  padding: 20px;
+  border: 2px solid rgb(76, 0, 255);
+  text-align: start;
+  color: white;
+}
+
+.item {
+  border: 1px solid rgb(0, 60, 255);
+  margin-top: 10px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.donetext {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.inputarea {
+  text-align: center;
+  margin-bottom: 20px;
+  width: 100%; 
+}
+
+input {
+  width: 250px; 
+  padding: 4px;
+  border: 2px solid rgb(0, 132, 255);
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  display: inline-block; 
+}
+
+.addbtn {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 10px;
+  background-color: #00233a;
+}
+
+
+.updwnbtn {
+  margin-left: 5px;
+  background-color: #132e00;
+}
+
+.editbtn {
+  margin-left: 5px;
+  background-color: #ffffff27;
+}
+
+.dltbtn {
+  margin-left: 5px;
+  background-color: #3d0000;
+}
+
+
+.addbtn:hover {
+  background-color: rgb(0, 48, 119);
+  color: rgb(255, 255, 255);
+  border: 1px solid rgb(0, 132, 255);
+}
+
+.editbtn:hover {
+  background-color: rgba(255, 255, 255, 0.26);
+  color: rgb(255, 255, 255);
+  border: 1px solid rgb(255, 255, 255);
+}
+
+.updwnbtn:hover {
+  background-color: rgb(20, 119, 0);
+  color: rgb(255, 255, 255);
+  border: 1px solid rgb(21, 255, 0);
+}
+
+.dltbtn:hover {
+  background-color: rgb(119, 0, 0);
+  color: rgb(255, 255, 255);
+  border: 1px solid rgb(255, 0, 0);
+}
+
+input:focus {
+  outline: 2px solid rgb(255, 0, 0);
+  background-color: #1a1a1a;
+}
